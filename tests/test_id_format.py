@@ -11,5 +11,5 @@ def test_allowed_id_characters_are_accepted(
         json={"id": reservation_id, "sku": "A", "quantity": 1},
     )
 
-    assert response.status_code == 200
+    assert response.status_code == 201
     assert response.json() == {"id": reservation_id}
