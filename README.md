@@ -191,6 +191,11 @@ Workflow `.github/workflows/ci.yml` запускается на `push` и `pull_
 устанавливает Python 3.12 и зависимости из `requirements-dev.txt`, затем
 выполняет `python -m pytest -q` и `ruff check ..`.
 
+Запуски из PR #1:
+
+- [упавший запуск](https://github.com/agolina07-a11y/plaba/actions/runs/51805417519) — тест ожидал статус 200 вместо 201;
+- [успешный запуск после исправления](https://github.com/agolina07-a11y/plaba/actions/runs/51805492556).
+
 ## Структура
 
 ```text
